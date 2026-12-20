@@ -1,0 +1,66 @@
+{
+  "custom1": {
+    "sounds": [
+      {
+        "name": "creators_totempop:custom1",
+        "stream": true
+      }
+    ]
+  },
+  "custom2": {
+    "sounds": [
+      {
+        "name": "creators_totempop:custom2",
+        "stream": true
+      }
+    ]
+  },
+  "custom3": {
+    "sounds": [
+      {
+        "name": "creators_totempop:custom3",
+        "stream": true
+      }
+    ]
+  },
+  "custom4": {
+    "sounds": [
+      {
+        "name": "creators_totempop:custom4",
+        "stream": true
+      }
+    ]
+  },
+  "custom5": {
+    "sounds": [
+      {
+        "name": "creators_totempop:custom5",
+        "stream": true
+      }
+    ]
+  },
+  "custom6": {
+    "sounds": [
+      {
+        "name": "creators_totempop:custom6",
+        "stream": true
+      }
+    ]
+  },
+  "custom7": {
+    "sounds": [
+      {
+        "name": "creators_totempop:custom7",
+        "stream": true
+      }
+    ]
+  },
+  "custom8": {
+    "sounds": [
+      {
+        "name": "creators_totempop:custom8",
+        "stream": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "creators_totempop",
+  "version": "${version}",
+  "name": "CreatorS Totem Pop",
+  "description": "Własne animacje i dźwięki popu totemu. Menu: klawisz J.",
+  "authors": ["CreatorS"],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/creators_totempop/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.creators.totempop.TotemPopClient"]
+  },
+  "mixins": ["creators_totempop.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
